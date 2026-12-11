@@ -9,15 +9,15 @@
   "videos": [
     {
       "video_id": "KHGSjvxjwAY",
-      "title": "Robert Bentley (iPad Pros - 0265)",
-      "description": "A live recording of iPad Pros with Robert Bentley. \n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5030943053709312",
+      "title": "Year End Catchup with Riley Hill (iPad Pros - 0265)",
+      "description": "A live recording of iPad Pros. \n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5030943053709312",
       "thumbnail_url": "https://i.ytimg.com/vi/KHGSjvxjwAY/maxresdefault.jpg",
-      "view_count": 0,
+      "view_count": 34,
       "like_count": 0,
       "comment_count": 0,
-      "duration": "",
-      "duration_secs": 0,
-      "published_at": "2026-12-08T16:39:37Z",
+      "duration": "1:36:03",
+      "duration_secs": 5763,
+      "published_at": "2026-12-10T18:09:34Z",
       "channel_id": "UCPq0Xj9HbOXSpEpKiX0brnA",
       "channel_name": "Tim Chaten",
       "channel_youtube_title": "Tim Chaten",
@@ -26,15 +26,15 @@
       "video_url": "https://www.youtube.com/watch?v=KHGSjvxjwAY",
       "engagement_rate": 0.0,
       "comment_rate": 0.0,
-      "video_length_type": "Shorts",
+      "video_length_type": "Long",
       "content_tags": [
         "其他"
       ],
       "video_type": "其他",
       "brand_mentions": [],
       "hot_level": "",
-      "view_to_sub_ratio": 0.0,
-      "view_to_sub_tier": "频道冷启",
+      "view_to_sub_ratio": 1.99,
+      "view_to_sub_tier": "频道一般",
       "relevance_score": 60
     },
     {
@@ -42,7 +42,7 @@
       "title": "Crowd Room with Jimi Olaoya (Vision Pros - 0080)",
       "description": "Jimi Olaoya is the developer of Crowd Room; an app to help you practice public speaking. We dive into his app and a few other random Apple Vision Pro topics. \n\nEarly episodes with chapter markers are available by supporting the podcast at www.visionpros.fm/patreon. \n\nEarly episodes are also now available in Apple Podcasts!\n\nShow notes are available at www.VisionPros.fm. Feedback is welcomed at tim@visionpros.fm.\n\nLinks:\n- https://www.adejimi.com/vision-crowd-room.html\n\nChapter Markers:\n00:00:00:",
       "thumbnail_url": "https://i.ytimg.com/vi/JJbkXXfFDJc/maxresdefault.jpg",
-      "view_count": 14,
+      "view_count": 16,
       "like_count": 0,
       "comment_count": 0,
       "duration": "35:19",
@@ -63,7 +63,7 @@
       "video_type": "其他",
       "brand_mentions": [],
       "hot_level": "",
-      "view_to_sub_ratio": 0.82,
+      "view_to_sub_ratio": 0.94,
       "view_to_sub_tier": "频道冷启",
       "relevance_score": 30
     },
