@@ -8,13 +8,76 @@
   },
   "videos": [
     {
+      "video_id": "Xb28m2ejvHk",
+      "title": "Overtime Episode 095: You Are a Tool, Not My Friend",
+      "description": "Jeff finally solves the mystery of his HomePod mini 2 Mac speaker setup, and Fern puts Siri AI's new cross-app actions through their paces to see what they can really do. From there, we check out Safari's new image search in iOS 27.4, talk about why the Siri recap feature for Apple Watch got pulled, and wrap up with ChatGPT Skydive.\n\nChapters\n0:00 Intro\n1:20 Listener Comments on iPhone Duo Front Screen\n5:46 Voice Chats with AI Agents\n10:10 Why Fern Insists Chatbots Are Just Tools\n13:42 HomePod M",
+      "thumbnail_url": "https://i.ytimg.com/vi/Xb28m2ejvHk/maxresdefault.jpg",
+      "view_count": 144,
+      "like_count": 12,
+      "comment_count": 0,
+      "duration": "54:24",
+      "duration_secs": 3264,
+      "published_at": "2026-12-19T00:22:36Z",
+      "channel_id": "UChjRM_qQAaOAiLNbOGbYcRA",
+      "channel_name": "9to5Mac",
+      "channel_youtube_title": "9to5Mac",
+      "channel_group": "B_ipad_vertical",
+      "channel_subscriber_count": 949000,
+      "video_url": "https://www.youtube.com/watch?v=Xb28m2ejvHk",
+      "engagement_rate": 8.33,
+      "comment_rate": 0.0,
+      "video_length_type": "Long",
+      "content_tags": [
+        "其他Apple"
+      ],
+      "video_type": "其他",
+      "brand_mentions": [],
+      "hot_level": "",
+      "view_to_sub_ratio": 0.02,
+      "view_to_sub_tier": "频道冷启",
+      "relevance_score": 30
+    },
+    {
+      "video_id": "vaydGXu6tWA",
+      "title": "Apple Vision Pro Is the Best Product Apple Made, But Nobody Wants It",
+      "description": "🍎 Best Apple Deals:\n🎧 AirPods Pro 3 – $149 – https://link.amazon/B00nMuq5t\n🎵 AirPods 5 – $89 – https://link.amazon/B0b5m0sJc\n💻 M5 MacBook Air 13-inch – $999 – https://link.amazon/B09B6lsZR\n⌚ Apple Watch Series 12 – $299 – https://link.amazon/B03X5zf6b\n⚡ CUKTECH 10 Ultra 100W Charger – $57 – https://link.amazon/B05Jf9s2Z\n🔌 KUXIU 60W AVS Charger – $29 – https://kuxiu.com/products/60w-avs-white?ref=bjyfkxdn\n🌀 ESR Cyclone Charger – $39 – https://link.amazon/B0i0svP6f\n💳 MOFT Wallet Stand – $22 – http",
+      "thumbnail_url": "https://i.ytimg.com/vi/vaydGXu6tWA/maxresdefault.jpg",
+      "view_count": 12650,
+      "like_count": 245,
+      "comment_count": 54,
+      "duration": "8:01",
+      "duration_secs": 481,
+      "published_at": "2026-12-18T16:20:33Z",
+      "channel_id": "UChjRM_qQAaOAiLNbOGbYcRA",
+      "channel_name": "9to5Mac",
+      "channel_youtube_title": "9to5Mac",
+      "channel_group": "B_ipad_vertical",
+      "channel_subscriber_count": 949000,
+      "video_url": "https://www.youtube.com/watch?v=vaydGXu6tWA",
+      "engagement_rate": 2.36,
+      "comment_rate": 0.427,
+      "video_length_type": "Medium",
+      "content_tags": [
+        "其他Apple"
+      ],
+      "video_type": "推荐/Best",
+      "brand_mentions": [
+        "ESR",
+        "AirPods"
+      ],
+      "hot_level": "",
+      "view_to_sub_ratio": 1.33,
+      "view_to_sub_tier": "频道一般",
+      "relevance_score": 30
+    },
+    {
       "video_id": "CYA4OgxPUzs",
       "title": "Mac Neo: The $399 Mac That Could Change Everything",
       "description": "🍎 Best Apple Deals:\n🎧 AirPods Pro 3 – $149 – https://link.amazon/B00nMuq5t\n🎵 AirPods 5 – $89 – https://link.amazon/B0b5m0sJc\n💻 M5 MacBook Air 13-inch – $999 – https://link.amazon/B09B6lsZR\n⌚ Apple Watch Series 12 – $299 – https://link.amazon/B03X5zf6b\n⚡ CUKTECH 10 Ultra 100W Charger – $57 – https://link.amazon/B05Jf9s2Z\n🔌 KUXIU 60W AVS Charger – $29 – https://kuxiu.com/products/60w-avs-white?ref=bjyfkxdn\n🌀 ESR Cyclone Charger – $39 – https://link.amazon/B0i0svP6f\n💳 MOFT Wallet Stand – $22 – http",
       "thumbnail_url": "https://i.ytimg.com/vi/CYA4OgxPUzs/maxresdefault.jpg",
-      "view_count": 25070,
-      "like_count": 509,
-      "comment_count": 57,
+      "view_count": 75920,
+      "like_count": 1140,
+      "comment_count": 113,
       "duration": "8:52",
       "duration_secs": 532,
       "published_at": "2026-12-17T17:10:51Z",
@@ -24,8 +87,8 @@
       "channel_group": "B_ipad_vertical",
       "channel_subscriber_count": 949000,
       "video_url": "https://www.youtube.com/watch?v=CYA4OgxPUzs",
-      "engagement_rate": 2.26,
-      "comment_rate": 0.227,
+      "engagement_rate": 1.65,
+      "comment_rate": 0.149,
       "video_length_type": "Medium",
       "content_tags": [
         "其他Apple"
@@ -36,8 +99,8 @@
         "AirPods"
       ],
       "hot_level": "",
-      "view_to_sub_ratio": 2.64,
-      "view_to_sub_tier": "频道一般",
+      "view_to_sub_ratio": 8.0,
+      "view_to_sub_tier": "频道高分",
       "relevance_score": 30
     },
     {
@@ -45,9 +108,9 @@
       "title": "iOS 27.4 Beta 1 – Apple Isn't Slowing Down! Everything New!",
       "description": "🍎 Best Apple Deals:\n🎧 AirPods Pro 3 – $149 – https://link.amazon/B00nMuq5t\n🎵 AirPods 5 – $89 – https://link.amazon/B0b5m0sJc\n💻 M5 MacBook Air 13-inch – $999 – https://link.amazon/B09B6lsZR\n⌚ Apple Watch Series 12 – $299 – https://link.amazon/B03X5zf6b\n⚡ CUKTECH 10 Ultra 100W Charger – $57 – https://link.amazon/B05Jf9s2Z\n🔌 KUXIU 60W AVS Charger – $29 – https://kuxiu.com/products/60w-avs-white?ref=bjyfkxdn\n🌀 ESR Cyclone Charger – $39 – https://link.amazon/B0i0svP6f\n💳 MOFT Wallet Stand – $22 – http",
       "thumbnail_url": "https://i.ytimg.com/vi/J4T65WSt8jc/maxresdefault.jpg",
-      "view_count": 86779,
-      "like_count": 1069,
-      "comment_count": 93,
+      "view_count": 94549,
+      "like_count": 1144,
+      "comment_count": 97,
       "duration": "8:21",
       "duration_secs": 501,
       "published_at": "2026-12-15T20:29:43Z",
@@ -57,8 +120,8 @@
       "channel_group": "B_ipad_vertical",
       "channel_subscriber_count": 949000,
       "video_url": "https://www.youtube.com/watch?v=J4T65WSt8jc",
-      "engagement_rate": 1.34,
-      "comment_rate": 0.107,
+      "engagement_rate": 1.31,
+      "comment_rate": 0.103,
       "video_length_type": "Medium",
       "content_tags": [
         "其他Apple"
@@ -69,7 +132,7 @@
         "AirPods"
       ],
       "hot_level": "",
-      "view_to_sub_ratio": 9.14,
+      "view_to_sub_ratio": 9.96,
       "view_to_sub_tier": "频道高分",
       "relevance_score": 30
     },
@@ -78,9 +141,9 @@
       "title": "iPhone Duo: Yeah, The Compromises Are Worth it, Here's Why!",
       "description": "🛍️ Products Mentioned:\n👉 Aulumu G09 MagSafe Grip & Stand ($44): https://link.amazon/B0889cJfL\n👉 Ohsnap MagSafe Grip & Stand ($37): https://www.ohsnap.com/9to5\n\n🍎 Best Apple Deals:\n🎧 AirPods Pro 3 – $149 – https://link.amazon/B00nMuq5t\n🎵 AirPods 5 – $89 – https://link.amazon/B0b5m0sJc\n💻 M5 MacBook Air 13-inch – $999 – https://link.amazon/B09B6lsZR\n⌚ Apple Watch Series 12 – $299 – https://link.amazon/B03X5zf6b\n⚡ CUKTECH 10 Ultra 100W Charger – $57 – https://link.amazon/B05Jf9s2Z\n🔌 KUXIU 60W AVS Ch",
       "thumbnail_url": "https://i.ytimg.com/vi/kToCuKdKKbg/maxresdefault.jpg",
-      "view_count": 135673,
-      "like_count": 1507,
-      "comment_count": 196,
+      "view_count": 150504,
+      "like_count": 1641,
+      "comment_count": 203,
       "duration": "13:42",
       "duration_secs": 822,
       "published_at": "2026-12-15T17:05:10Z",
@@ -90,8 +153,8 @@
       "channel_group": "B_ipad_vertical",
       "channel_subscriber_count": 949000,
       "video_url": "https://www.youtube.com/watch?v=kToCuKdKKbg",
-      "engagement_rate": 1.26,
-      "comment_rate": 0.144,
+      "engagement_rate": 1.23,
+      "comment_rate": 0.135,
       "video_length_type": "Medium",
       "content_tags": [
         "其他Apple"
@@ -101,7 +164,7 @@
         "AirPods"
       ],
       "hot_level": "",
-      "view_to_sub_ratio": 14.3,
+      "view_to_sub_ratio": 15.86,
       "view_to_sub_tier": "频道爆款",
       "relevance_score": 30
     },
@@ -110,9 +173,9 @@
       "title": "Apple Says Siri Can Do All of This Now... Let's Find Out!",
       "description": "🍎 Best Apple Deals:\n🎧 AirPods Pro 3 – $149 – https://link.amazon/B00nMuq5t\n🎵 AirPods 5 – $89 – https://link.amazon/B0b5m0sJc\n💻 M5 MacBook Air 13-inch – $999 – https://link.amazon/B09B6lsZR\n⌚ Apple Watch Series 12 – $299 – https://link.amazon/B03X5zf6b\n⚡ CUKTECH 10 Ultra 100W Charger – $57 – https://link.amazon/B05Jf9s2Z\n🔌 KUXIU 60W AVS Charger – $29 – https://kuxiu.com/products/60w-avs-white?ref=bjyfkxdn\n🌀 ESR Cyclone Charger – $39 – https://link.amazon/B0i0svP6f\n💳 MOFT Wallet Stand – $22 – http",
       "thumbnail_url": "https://i.ytimg.com/vi/mtixtN10AG8/maxresdefault.jpg",
-      "view_count": 131669,
-      "like_count": 1643,
-      "comment_count": 158,
+      "view_count": 139812,
+      "like_count": 1733,
+      "comment_count": 164,
       "duration": "13:12",
       "duration_secs": 792,
       "published_at": "2026-12-14T20:26:35Z",
@@ -122,8 +185,8 @@
       "channel_group": "B_ipad_vertical",
       "channel_subscriber_count": 949000,
       "video_url": "https://www.youtube.com/watch?v=mtixtN10AG8",
-      "engagement_rate": 1.37,
-      "comment_rate": 0.12,
+      "engagement_rate": 1.36,
+      "comment_rate": 0.117,
       "video_length_type": "Medium",
       "content_tags": [
         "其他Apple"
@@ -134,7 +197,7 @@
         "AirPods"
       ],
       "hot_level": "",
-      "view_to_sub_ratio": 13.87,
+      "view_to_sub_ratio": 14.73,
       "view_to_sub_tier": "频道爆款",
       "relevance_score": 30
     },
@@ -143,8 +206,8 @@
       "title": "iOS 27.3 is OUT! It's WAY Bigger Than You Think!",
       "description": "🎁 This holiday, give someone an AI memory they can wear. Memoket Gem connects their conversations so they know what to do next. 🧠\n\n🏷️ Save 10% on Memoket Gem with code NQLDOBAF on Amazon or Memoket’s website.\n\n⌚ Amazon · Apple Watch Co-Wear Band: https://memoket.s.gy/hg26-9to5mac-co-wear\n🛒 Amazon · Standalone Wristband: https://memoket.s.gy/hg26-9to5mac-wristband\n🌐 Memoket official store: https://memoket.s.gy/hg26-9to5mac-yt\n\n🍎 Best Apple Deals:\n🎧 AirPods Pro 3 – $149 – https://link.amazon/B00nM",
       "thumbnail_url": "https://i.ytimg.com/vi/-s_Ss4cm4AU/maxresdefault.jpg",
-      "view_count": 273308,
-      "like_count": 2858,
+      "view_count": 276936,
+      "like_count": 2893,
       "comment_count": 174,
       "duration": "15:24",
       "duration_secs": 924,
@@ -156,7 +219,7 @@
       "channel_subscriber_count": 949000,
       "video_url": "https://www.youtube.com/watch?v=-s_Ss4cm4AU",
       "engagement_rate": 1.11,
-      "comment_rate": 0.064,
+      "comment_rate": 0.063,
       "video_length_type": "Long",
       "content_tags": [
         "其他Apple"
@@ -166,7 +229,7 @@
         "AirPods"
       ],
       "hot_level": "",
-      "view_to_sub_ratio": 28.8,
+      "view_to_sub_ratio": 29.18,
       "view_to_sub_tier": "频道爆款",
       "relevance_score": 30
     },
@@ -175,7 +238,7 @@
       "title": "Overtime Episode 094: A proof of concept",
       "description": "Sponsored by Memoket: https://bit.ly/4sEtlBZ - Memoket Gem is an AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. Save 10% with code NQLDOBAF on Amazon (https://amzn.to/4662EMh) and Memoket's website (https://bit.ly/4sEtlBZ).\n\nhttps://link.amazon/B0050vinB\n\nhttps://link.amazon/B05AAyxUR\n\nhttps://link.amazon/B0eBddJfm\n\nhttps://link.amazon/B0gBaoFca\n\nhttps://link.amazon/B0fKNapCN\n\nhttps://link.amazon/B0aYeLam",
       "thumbnail_url": "https://i.ytimg.com/vi/-JrvG6yKpoY/maxresdefault.jpg",
-      "view_count": 6666,
+      "view_count": 6774,
       "like_count": 73,
       "comment_count": 11,
       "duration": "40:11",
@@ -187,8 +250,8 @@
       "channel_group": "B_ipad_vertical",
       "channel_subscriber_count": 949000,
       "video_url": "https://www.youtube.com/watch?v=-JrvG6yKpoY",
-      "engagement_rate": 1.26,
-      "comment_rate": 0.165,
+      "engagement_rate": 1.24,
+      "comment_rate": 0.162,
       "video_length_type": "Long",
       "content_tags": [
         "其他Apple"
@@ -196,7 +259,7 @@
       "video_type": "其他",
       "brand_mentions": [],
       "hot_level": "",
-      "view_to_sub_ratio": 0.7,
+      "view_to_sub_ratio": 0.71,
       "view_to_sub_tier": "频道冷启",
       "relevance_score": 30
     },
@@ -205,9 +268,9 @@
       "title": "4 iPhone Duo Accessories You NEED To Get!",
       "description": "🍎 Products Mentioned:\n📱 PITAKA iPhone Duo Case w/ Screen Protector ($100): https://link.amazon/B00RwNEi1\n🔘 AULUMU G05 MagSafe Grip ($35): https://link.amazon/B0j53e68y\n🔘 AULUMU G09 MagSafe Grip ($45): https://link.amazon/B0i1naWxx\n🧲 Ohsnap Ultra-Thin MagSafe Grip ($37): https://www.ohsnap.com/9to5\n⚡ KUXIU 60W AVS Charger ($29): https://kuxiu.com/products/60w-avs-white?ref=bjyfkxdn\n🔋 No.11 Fold Cube 3-in-1 Qi2.2 Charger ($109): https://no11.co/products/fold-cube-fl301?ref=FERNANDOSILVA\n\nI've been",
       "thumbnail_url": "https://i.ytimg.com/vi/LvuVpujknOc/maxresdefault.jpg",
-      "view_count": 48103,
-      "like_count": 576,
-      "comment_count": 54,
+      "view_count": 49902,
+      "like_count": 592,
+      "comment_count": 56,
       "duration": "9:45",
       "duration_secs": 585,
       "published_at": "2026-12-13T18:28:06Z",
@@ -217,7 +280,7 @@
       "channel_group": "B_ipad_vertical",
       "channel_subscriber_count": 949000,
       "video_url": "https://www.youtube.com/watch?v=LvuVpujknOc",
-      "engagement_rate": 1.31,
+      "engagement_rate": 1.3,
       "comment_rate": 0.112,
       "video_length_type": "Medium",
       "content_tags": [
@@ -226,7 +289,7 @@
       "video_type": "其他",
       "brand_mentions": [],
       "hot_level": "",
-      "view_to_sub_ratio": 5.07,
+      "view_to_sub_ratio": 5.26,
       "view_to_sub_tier": "频道高分",
       "relevance_score": 30
     },
@@ -235,9 +298,9 @@
       "title": "Apple Wallet Can Do WAY More Than You Think!",
       "description": "🍎 Best Apple Deals:\n🎧 AirPods Pro 3 – $149 – https://link.amazon/B00nMuq5t\n🎵 AirPods 5 – $89 – https://link.amazon/B0b5m0sJc\n💻 M5 MacBook Air 13-inch – $999 – https://link.amazon/B09B6lsZR\n⌚ Apple Watch Series 12 – $299 – https://link.amazon/B03X5zf6b\n⚡ CUKTECH 10 Ultra 100W Charger – $57 – https://link.amazon/B05Jf9s2Z\n🔌 KUXIU 60W AVS Charger – $29 – https://kuxiu.com/products/60w-avs-white?ref=bjyfkxdn\n🌀 ESR Cyclone Charger – $39 – https://link.amazon/B0i0svP6f\n💳 MOFT Wallet Stand – $22 – http",
       "thumbnail_url": "https://i.ytimg.com/vi/2oS5tvf5oPY/maxresdefault.jpg",
-      "view_count": 88783,
-      "like_count": 1090,
-      "comment_count": 36,
+      "view_count": 93149,
+      "like_count": 1120,
+      "comment_count": 37,
       "duration": "9:11",
       "duration_secs": 551,
       "published_at": "2026-12-12T14:41:16Z",
@@ -247,8 +310,8 @@
       "channel_group": "B_ipad_vertical",
       "channel_subscriber_count": 949000,
       "video_url": "https://www.youtube.com/watch?v=2oS5tvf5oPY",
-      "engagement_rate": 1.27,
-      "comment_rate": 0.041,
+      "engagement_rate": 1.24,
+      "comment_rate": 0.04,
       "video_length_type": "Medium",
       "content_tags": [
         "其他Apple"
@@ -259,73 +322,8 @@
         "AirPods"
       ],
       "hot_level": "",
-      "view_to_sub_ratio": 9.36,
+      "view_to_sub_ratio": 9.82,
       "view_to_sub_tier": "频道高分",
-      "relevance_score": 30
-    },
-    {
-      "video_id": "8Paew1Zfk0E",
-      "title": "Apple's 2027 iPads Are About to Change EVERYTHING!",
-      "description": "🍎 Best Apple Deals:\n🎧 AirPods Pro 3 – $149 – https://link.amazon/B00nMuq5t\n🎵 AirPods 5 – $89 – https://link.amazon/B0b5m0sJc\n💻 M5 MacBook Air 13-inch – $999 – https://link.amazon/B09B6lsZR\n⌚ Apple Watch Series 12 – $299 – https://link.amazon/B03X5zf6b\n⚡ CUKTECH 10 Ultra 100W Charger – $57 – https://link.amazon/B05Jf9s2Z\n🔌 KUXIU 60W AVS Charger – $29 – https://kuxiu.com/products/60w-avs-white?ref=bjyfkxdn\n🌀 ESR Cyclone Charger – $39 – https://link.amazon/B0i0svP6f\n💳 MOFT Wallet Stand – $22 – http",
-      "thumbnail_url": "https://i.ytimg.com/vi/8Paew1Zfk0E/maxresdefault.jpg",
-      "view_count": 150582,
-      "like_count": 1736,
-      "comment_count": 234,
-      "duration": "9:15",
-      "duration_secs": 555,
-      "published_at": "2026-12-11T15:44:11Z",
-      "channel_id": "UChjRM_qQAaOAiLNbOGbYcRA",
-      "channel_name": "9to5Mac",
-      "channel_youtube_title": "9to5Mac",
-      "channel_group": "B_ipad_vertical",
-      "channel_subscriber_count": 949000,
-      "video_url": "https://www.youtube.com/watch?v=8Paew1Zfk0E",
-      "engagement_rate": 1.31,
-      "comment_rate": 0.155,
-      "video_length_type": "Medium",
-      "content_tags": [
-        "其他Apple"
-      ],
-      "video_type": "其他",
-      "brand_mentions": [
-        "ESR",
-        "AirPods"
-      ],
-      "hot_level": "",
-      "view_to_sub_ratio": 15.87,
-      "view_to_sub_tier": "频道爆款",
-      "relevance_score": 30
-    },
-    {
-      "video_id": "cKujKaYietU",
-      "title": "Don't Buy ANY Apple Gifts Until You Watch This!",
-      "description": "This holiday, give someone an AI memory they can wear. Memoket Gem connects their conversations so they know what to do next. Save 10% on Memoket Gem with code [NQLDOBAF] on Amazon or Memoket’s website.\n\nAmazon · Apple Watch Co-Wear Band: https://memoket.s.gy/hg26-9to5mac-co-wear\nAmazon · Standalone Wristband: https://memoket.s.gy/hg26-9to5mac-wristband\nMemoket official store: https://memoket.s.gy/hg26-9to5mac-yt\n\n🍎 Products Mentioned:\n🎧 AirPods Pro 3 – $149 – https://link.amazon/B00nMuq5t\n🎵 Air",
-      "thumbnail_url": "https://i.ytimg.com/vi/cKujKaYietU/maxresdefault.jpg",
-      "view_count": 14183,
-      "like_count": 214,
-      "comment_count": 9,
-      "duration": "12:51",
-      "duration_secs": 771,
-      "published_at": "2026-12-10T16:40:15Z",
-      "channel_id": "UChjRM_qQAaOAiLNbOGbYcRA",
-      "channel_name": "9to5Mac",
-      "channel_youtube_title": "9to5Mac",
-      "channel_group": "B_ipad_vertical",
-      "channel_subscriber_count": 949000,
-      "video_url": "https://www.youtube.com/watch?v=cKujKaYietU",
-      "engagement_rate": 1.57,
-      "comment_rate": 0.063,
-      "video_length_type": "Medium",
-      "content_tags": [
-        "其他Apple"
-      ],
-      "video_type": "其他",
-      "brand_mentions": [
-        "AirPods"
-      ],
-      "hot_level": "",
-      "view_to_sub_ratio": 1.49,
-      "view_to_sub_tier": "频道一般",
       "relevance_score": 30
     }
   ]

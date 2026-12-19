@@ -8,6 +8,36 @@
   },
   "videos": [
     {
+      "video_id": "DGLvfu-R09s",
+      "title": "2026 Year in Review with Riley Hill (iPad Pros - 0266)",
+      "description": "Tim and Riley discuss 2026 and some other odds and ends. \n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5030943053709312",
+      "thumbnail_url": "https://i.ytimg.com/vi/DGLvfu-R09s/maxresdefault.jpg?v=6",
+      "view_count": 1,
+      "like_count": 0,
+      "comment_count": 0,
+      "duration": "",
+      "duration_secs": 0,
+      "published_at": "2026-12-19T00:39:02Z",
+      "channel_id": "UCPq0Xj9HbOXSpEpKiX0brnA",
+      "channel_name": "Tim Chaten",
+      "channel_youtube_title": "Tim Chaten",
+      "channel_group": "B_ipad_vertical",
+      "channel_subscriber_count": 1710,
+      "video_url": "https://www.youtube.com/watch?v=DGLvfu-R09s",
+      "engagement_rate": 0.0,
+      "comment_rate": 0.0,
+      "video_length_type": "Shorts",
+      "content_tags": [
+        "其他"
+      ],
+      "video_type": "评测",
+      "brand_mentions": [],
+      "hot_level": "",
+      "view_to_sub_ratio": 0.06,
+      "view_to_sub_tier": "频道冷启",
+      "relevance_score": 60
+    },
+    {
       "video_id": "7Yb0QpNVxXk",
       "title": "Spatial Media Toolkit with Ryan Gordon (Vision Pros - 0080)",
       "description": "Ryan Gordon is the developer behind Spatial Media Toolkit; an app that converts your 2D images and videos into spatial images and photos to be enjoyed in your Apple Vision Pro. \n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5030943053709312",
@@ -276,36 +306,6 @@
       "view_to_sub_ratio": 1.05,
       "view_to_sub_tier": "频道一般",
       "relevance_score": 60
-    },
-    {
-      "video_id": "RfzJPgeEqAs",
-      "title": "Jonathan Bereyziat from Immersa (Vision Pros - 0077)",
-      "description": "Jonathan Bereyziat from Immersa is on the podcast to discuss the upcoming Immersive Warsaw event, distribution of immersive films, and much more. \n\nEarly episodes are available by supporting the podcast at www.visionpros.fm/patreon. \n\nEarly episodes are also now available in Apple Podcasts!\n\nShow notes are available at www.VisionPros.fm. Feedback is welcomed at tim@visionpros.fm.\n\nLinks:\n- https://xrmust.com/xr-magazine/immersive-warsaw-first-edition-immersa/\n- https://immersa.app/immersive-wars",
-      "thumbnail_url": "https://i.ytimg.com/vi/RfzJPgeEqAs/maxresdefault.jpg",
-      "view_count": 39,
-      "like_count": 1,
-      "comment_count": 1,
-      "duration": "50:21",
-      "duration_secs": 3021,
-      "published_at": "2026-10-15T09:00:06Z",
-      "channel_id": "UCPq0Xj9HbOXSpEpKiX0brnA",
-      "channel_name": "Tim Chaten",
-      "channel_youtube_title": "Tim Chaten",
-      "channel_group": "B_ipad_vertical",
-      "channel_subscriber_count": 1710,
-      "video_url": "https://www.youtube.com/watch?v=RfzJPgeEqAs",
-      "engagement_rate": 5.13,
-      "comment_rate": 2.564,
-      "video_length_type": "Long",
-      "content_tags": [
-        "其他"
-      ],
-      "video_type": "其他",
-      "brand_mentions": [],
-      "hot_level": "",
-      "view_to_sub_ratio": 2.28,
-      "view_to_sub_tier": "频道一般",
-      "relevance_score": 20
     }
   ]
 }
